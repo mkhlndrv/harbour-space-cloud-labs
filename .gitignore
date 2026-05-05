@@ -1,0 +1,16 @@
+*.json
+!**/manifest.json
+!**/labels/*.json
+.env
+.env.*
+!.env.example
+*credentials*
+service-account*.json
+__pycache__/
+.ipynb_checkpoints/
+*.jpg
+*.jpeg
+*.png
+*.webp
+.DS_Store
+.venv/
